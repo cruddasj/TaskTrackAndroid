@@ -25,7 +25,7 @@
     "@capacitor/local-notifications": "^9.0.0",
     "@capacitor/push-notifications": "^9.0.2",
     "@capacitor/share": "^9.0.2",
-    "@capawesome-team/capacitor-android-battery-optimization": "^8.0.1",
+    "@capawesome-team/capacitor-android-battery-optimization": "^9.0.0",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^9.6.0",
